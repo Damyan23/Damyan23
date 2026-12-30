@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Game programmer</b> · combat, enemy AI, and the systems underneath them<br>
-  Forth-year Creative Media &amp; Game Technologies student at Saxion · open to work
+  Fourth-year Creative Media &amp; Game Technologies student at Saxion · open to work
 </p>
 
 <p align="center">
@@ -94,3 +94,10 @@ A third-person horror roguelike in **Unreal Engine 5 and C++**: Soulslike combat
 - **[Advent of Code](https://github.com/Damyan23/Advent-Of-Code)**: my solutions in C++
 
 </details>
+
+## My commits, being eaten
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Damyan23/Damyan23/output/snake-dark.svg">
+  <img width="100%" alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Damyan23/Damyan23/output/snake.svg">
+</picture>
