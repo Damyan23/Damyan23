@@ -108,9 +108,3 @@ A third-person horror roguelike in **Unreal Engine 5 and C++**: Soulslike combat
 - **[Pong machine learning](https://github.com/Damyan23/Pong-Machine-Learning)**: C#
 
 </details>
-
-## Recent activity
-
-<p align="center">
-  <img width="100%" alt="Graph of my GitHub contributions over the last month" src="https://github-readme-activity-graph.vercel.app/graph?username=Damyan23&bg_color=0d1117&color=c9d1d9&line=63b3d9&point=d95f4b&area=true&area_color=63b3d9&hide_border=true&custom_title=Recent%20commits">
-</p>
