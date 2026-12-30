@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Game programmer</b> · combat, enemy AI, and the systems underneath them<br>
-  Third-year Creative Media &amp; Game Technologies student at Saxion · open to work
+  Forth-year Creative Media &amp; Game Technologies student at Saxion · open to work
 </p>
 
 <p align="center">
