@@ -81,23 +81,36 @@ A third-person horror roguelike in **Unreal Engine 5 and C++**: Soulslike combat
       <p><a href="https://github.com/Damyan23/Procedurally-Generated-Maze">Code</a> · <a href="https://dpeychev.dev/project.html?id=hex-maze">Read more</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Damyan23/Advent-Of-Code"><img src="assets/advent-of-code.png" width="100%" alt="Advent of Code"></a>
+      <h3>Advent of Code</h3>
+      <p>My solutions to the yearly programming puzzles, written in C++.</p>
+      <p><code>C++ · Algorithms</code></p>
+      <p><a href="https://github.com/Damyan23/Advent-Of-Code">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Damyan23/OpenGL"><img src="assets/opengl.png" width="100%" alt="OpenGL Renderer"></a>
+      <h3>OpenGL Renderer</h3>
+      <p>A 3D renderer built from scratch, from an empty window to lit, textured shapes with a free-look camera.</p>
+      <p><code>C++ · OpenGL · GLSL</code></p>
+      <p><a href="https://github.com/Damyan23/OpenGL">Code</a> · <a href="https://dpeychev.dev/project.html?id=opengl-renderer">Read more</a></p>
+    </td>
+  </tr>
 </table>
 
 <details>
 <summary><b>Smaller experiments</b></summary>
 <br>
 
-- **[OpenGL renderer](https://github.com/Damyan23/OpenGL)**: a 3D renderer in C++, from empty window to lit, textured shapes
 - **[2D physics engine](https://github.com/Damyan23/2D-Physic-Engine)**: circle and square collisions in C#
 - **[Procedurally generated city](https://github.com/Damyan23/Procedurally-Generated-City)**: C#
 - **[Pong machine learning](https://github.com/Damyan23/Pong-Machine-Learning)**: C#
-- **[Advent of Code](https://github.com/Damyan23/Advent-Of-Code)**: my solutions in C++
 
 </details>
 
-## My commits, being eaten
+## Recent activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Damyan23/Damyan23/output/snake-dark.svg">
-  <img width="100%" alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Damyan23/Damyan23/output/snake.svg">
-</picture>
+<p align="center">
+  <img width="100%" alt="Graph of my GitHub contributions over the last month" src="https://github-readme-activity-graph.vercel.app/graph?username=Damyan23&bg_color=0d1117&color=c9d1d9&line=63b3d9&point=d95f4b&area=true&area_color=63b3d9&hide_border=true&custom_title=Recent%20commits">
+</p>
